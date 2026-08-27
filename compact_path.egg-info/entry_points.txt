@@ -1,0 +1,2 @@
+[console_scripts]
+compact-path = compact_path:main
