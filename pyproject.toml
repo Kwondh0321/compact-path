@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "compact-path"
 version = "0.1.0"
-description = "Abbreviate long paths while keeping the most useful segments"
+description = "긴 경로에서 중요한 구간을 유지해 짧게 표시"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -25,3 +25,7 @@ compact-path = "compact_path:main"
 
 [tool.setuptools]
 py-modules = ["compact_path"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/compact-path"
+Issues = "https://github.com/Kwondh0321/compact-path/issues"
