@@ -1,4 +1,4 @@
-"""Abbreviate long paths while keeping the most useful segments."""
+"""긴 경로에서 중요한 구간을 유지해 짧게 표시. / Abbreviate long paths while keeping the most useful segments."""
 
 import argparse
 from pathlib import PurePath
